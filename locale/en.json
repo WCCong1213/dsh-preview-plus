@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Preview Plus",
+    "description": "Previews for the file formats the built-in panel reports as unsupported: macro-enabled workbooks (.xlsm/.xltx/.xltm) rendered as a cell grid, video and audio played in place, .zip contents listed, and a file card (size, kind, leading bytes) for other binary formats."
+  }
+}
