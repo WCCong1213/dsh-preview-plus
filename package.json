@@ -1,0 +1,38 @@
+{
+  "name": "dsh-preview-plus",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Extra document previews for the DSH file panel: macro-enabled spreadsheets (.xlsm/.xltx/.xltm), video and audio playback, archive listing, and a binary file card. Fills the formats the built-in preview reports as unsupported, so a file in the sidebar no longer dead-ends.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test/ooxml.mjs && node test/client.mjs"
+  }
+}
