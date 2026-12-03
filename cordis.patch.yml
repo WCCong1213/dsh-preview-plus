@@ -1,0 +1,4 @@
+# dsh-preview-plus bundle patch: mount the extra document preview plugin.
+- insert:
+    - id: preview-plus
+      name: 'dsh-preview-plus'
